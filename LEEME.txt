@@ -1,0 +1,16 @@
+APP «CAETANO» PARA EL CELULAR
+============================
+
+Estos archivos forman una página chiquita que se instala en el celular como una app
+(ícono de Caetano, nombre «Caetano», pantalla completa) y adentro abre la app de siempre.
+Los datos siguen en la planilla: no se guarda nada en el teléfono.
+
+1) Instalá primero la versión 6.20.3 de la app (Code.gs e Index.html), que permite mostrarse adentro.
+2) Subí TODOS estos archivos a GitHub Pages (gratis). Ver los pasos en el chat.
+3) En config.js pegá el enlace de la app (el que termina en /exec).
+4) En el celular abrí https://TU-USUARIO.github.io/caetano/ e instalala:
+   - Android (Chrome): aparece «Instalar app» (o menú ⋮ → Instalar app).
+   - iPhone (Safari): Compartir → «Agregar a inicio».
+
+Archivos: index.html, config.js, manifest.webmanifest, sw.js, icon-192.png, icon-512.png,
+icon-maskable-512.png, apple-touch-icon.png, favicon-32.png
